@@ -1,34 +1,12 @@
-# PassOP – Personal Password Manager 🔐
+# React + Vite
 
-PassOP is a **secure and user-friendly password manager** built using the **MERN stack (MongoDB, Express.js, React.js, Node.js)**.  
-It allows users to **store, edit, delete, and manage credentials** for websites and applications efficiently.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
----
+Currently, two official plugins are available:
 
-## Features
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-- **Add Credentials:** Save usernames and passwords for websites and apps.  
-- **Edit & Update:** Modify existing credentials seamlessly.  
-- **Delete Credentials:** Remove passwords no longer needed.  
-- **Copy to Clipboard:** Quickly copy usernames, passwords, or site URLs.  
-- **Show/Hide Passwords:** Toggle password visibility for convenience.  
-- **Unique IDs:** Each credential is uniquely identified using `UUID`.  
-- **Toast Notifications:** Smooth feedback for user actions.  
+## Expanding the ESLint configuration
 
----
-
-## Tech Stack
-
-- **Frontend:** React.js, Tailwind CSS  
-- **Backend:** Node.js, Express.js  
-- **Database:** MongoDB  
-- **Other Libraries:** `uuid` for unique IDs, `react-toastify` for notifications  
-
----
-
-## Installation
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/your-username/PassOP.git
-cd PassOP
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
